@@ -1,15 +1,15 @@
 # Privacy Policy
 
 **Effective Date:** November 1 2025  
-**App Name:** [Your App Name]  
-**Developer:** [Your Name or Company Name]  
-**Contact:** [Your Contact Email or Support URL]
+**App Name:** XpertDriver 
+**Developer:** Xpert IT Solutions 
+**Contact:** ashwani@xpertdispatch.com
 
 ---
 
 ## 1. Introduction
 
-[Your App Name] (“we”, “us”, or “our”) values your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use our app.
+XpertDriver values your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use our app.
 
 By using our app, you agree to the collection and use of information in accordance with this policy.
 
@@ -24,14 +24,14 @@ We collect only the information necessary to provide app functionality and impro
 - **Phone Number** — used for account verification, login, and communication related to your trips.
 
 ### Location
-- **Coarse Location** — used to display and coordinate trip or driver-related functionality.
+- **Coarse Location** — address is used to identify the locations of your pickup and delivery sites of a trip
 
 ### User Content
 - **Notes, Messages, or Comments** — used for trip-related communication between users and drivers.  
-- **Photos or Videos** — used when you upload or attach media within the app (e.g., proof of delivery or profile photo).
+- **Photoss** — used when you upload or attach a proof of document of your delivery within the app 
 
 ### Identifiers
-- **User ID** — a unique identifier created to manage your account and ensure secure access.
+- **User ID** — your phone number is used as your username for login
 
 ### Other Data
 - **Trip Details or Status Information** — used to manage and update the progress of your trip or service request.
@@ -43,7 +43,7 @@ We collect only the information necessary to provide app functionality and impro
 We use your information strictly for **app functionality**, including:
 - Creating and managing your account  
 - Verifying identity via phone number  
-- Enabling communication and coordination between users and drivers  
+- Enabling communication and coordination between dispatchers and drivers  
 - Updating trip progress and notes  
 - Maintaining app security and preventing fraud  
 
@@ -53,7 +53,7 @@ We do **not** sell, rent, or share your personal information for marketing or ad
 
 ## 4. Data Storage and Security
 
-Your information is stored securely on our servers. We take reasonable measures to protect your data against unauthorized access, alteration, disclosure, or destruction.
+Your information is stored securely only on our servers. We take reasonable measures to protect your data against unauthorized access, alteration, disclosure, or destruction.
 
 ---
 
@@ -85,7 +85,7 @@ Depending on your location, you may have the right to:
 - Request a copy of your data  
 - Withdraw consent for certain types of processing  
 
-To exercise your rights, contact us at **[Your Contact Email]**.
+To exercise your rights, contact us at **ashwani@xpertdispatch.com**.
 
 ---
 
@@ -99,6 +99,7 @@ We may update this Privacy Policy occasionally. The updated version will be post
 
 If you have any questions about this Privacy Policy or your data, please contact us at:
 
-**[Your Company or Developer Name]**  
-**Email:** [Your Contact Email]  
-**[Optional: Business Address]**
+**Xpert IT Solutions Inc.**  
+**Email:ashwani@xpertdispatch.com**   
+**Phone:+1 (905) 624-5959**
+**Address: 2570 Matheson Blvd E Suite 110-111, Mississauga, ON L4W 4Z**
